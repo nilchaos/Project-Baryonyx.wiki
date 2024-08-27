@@ -35,3 +35,4 @@ Both rear sections of the frame around the rear shackle mount have extensive cor
 All the body mount rubber and metal hardware that sits inside the rubber is toast.
 
 # Electrical
+There is an unknown keyed switch and indicator lamp on the dashboard. Once the dash can be removed this shall be investigated and traced to see what the purpose was. No key for this switch was supplied.
